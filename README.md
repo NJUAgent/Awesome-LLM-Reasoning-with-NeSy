@@ -188,6 +188,7 @@
 |[**ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation**](https://arxiv.org/abs/2409.01652) <br> | Arxiv | 2024 |Robotics|-|
 |[**LeanDojo: Theorem Proving with Retrieval-Augmented Language Models**](https://arxiv.org/abs/2306.15626)<br> | NeurIPS D&B | 2023 |Theorem Proving| [Github](https://leandojo.org/) |
 |[**LEGO-Prover: Neural Theorem Proving with Growing Libraries**](https://arxiv.org/abs/2310.00656)<br> | ICLR | 2024 |Theorem Proving| [Github](https://github.com/wiio12/LEGO-Prover) |
+|[**DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition**](https://arxiv.org/abs/2504.21801) <br> | Arxiv | 2025 |Theorem Proving|[Github](https://github.com/deepseek-ai/DeepSeek-Prover-V2)|
 |[**Proving Olympiad Inequalities by Synergizing LLMs and Symbolic Reasoning**](https://arxiv.org/abs/2502.13834) <br> | ICLR | 2025 |Theorem Proving|[Github](https://github.com/Lizn-zn/NeqLIPS/)|
 |[**Autoformalization with Large Language Models**](https://arxiv.org/abs/2205.12615) <br> | NeurIPS | 2022 |Theorem Proving| - |
 |[**Autoformalizing Euclidean Geometry**](https://arxiv.org/pdf/2405.17216)<br> | ICML | 2024 | Geometry Reasoning|[Github](https://github.com/loganrjmurphy/LeanEuclid) |
