@@ -72,6 +72,7 @@
 - [A Survey of Mathematical Reasoning in the Era of Multi-Modal Large Language Model: Benchmark, Method & Challenges](https://arxiv.org/abs/2412.11936)
 - [Multi-Modal Chain-of-Thought Reasoning:A Comprehensive Survey](https://arxiv.org/pdf/2503.12605)
 - [Exploring the Reasoning Abilities of Multi-Modal Large Language Models (MLLMs): A Comprehensive Survey on Emerging Trends in Multimodal Reasoning](https://arxiv.org/abs/2401.06805)
+- [Developing And Assessing Language Models For Logical Reasoning Over Natural Language](https://researchspace.auckland.ac.nz/items/c137d667-49c5-4fa4-9da0-c2e74e3d426f) (PhD Thesis, University of Auckland, 2025)
 
 
 ### Survey on LLM Planning
@@ -118,6 +119,7 @@
 |[**Logic Tensor Networks**](https://arxiv.org/abs/2012.13635) <br> | Artificial Intelligence | 2022 | [Github](https://github.com/logictensornetworks/logictensornetworks) |
 |[**Neuro-symbolic Learning Yielding Logical Constraints**](https://arxiv.org/abs/2410.20957) <br> | NeurIPS | 2023 | [Github](https://github.com/Lizn-zn/Nesy-Programming) |
 |[**Neural-Symbolic Recursive Machine for Systematic Generalization**](https://arxiv.org/abs/2210.01603) <br> | ICLR | 2024 | [Github](https://liqing.io/NSR/) |
+|[**From Symbolic Logic Reasoning to Soft Reasoning: A Neural-Symbolic Paradigm**](https://www.researchgate.net/publication/356695884_From_Symbolic_Logic_Reasoning_to_Soft_Reasoning_A_Neural-Symbolic_Paradigm) <br> | NZAIR | 2021 | [Github](https://github.com/Strong-AI-Lab/A-Neural-Symbolic-Paradigm) |
 
 
 ## 📖 Symbolic to LLM
@@ -138,6 +140,7 @@
 |[**A Symbolic Framework for Evaluating Mathematical Reasoning and Generalization with Transformers**](https://arxiv.org/abs/2305.12563) <br> | NAACL | 2024 |Math Reasoning|[Github](https://github.com/jmeadows17/transformers-for-calculus)|
 |[**Proving Olympiad Algebraic Inequalities without Human Demonstrations**](https://arxiv.org/abs/2406.14219)<br> | NeurIPS  | 2024 |Theorem Proving| [Github](https://sites.google.com/view/aips2) |
 |[**LogicAsker: Evaluating and Improving the Logical Reasoning Ability of Large Language Models**](https://arxiv.org/pdf/2401.00757)<br> | EMNLP | 2024 |Logical Reasoning| [Github](https://github.com/yxwan123/LogicAsker) |
+|[**AbductionRules: Training Transformers to Explain Unexpected Inputs**](https://arxiv.org/abs/2203.12186) <br> | ACL Findings | 2022 |Logical Reasoning|[Github](https://github.com/Strong-AI-Lab/AbductionRules)|
 
 
 ### LLM Formalize, Symbolic Augment
@@ -173,6 +176,7 @@
 |[**Neuro-Symbolic Integration Brings Causal and Reliable Reasoning Proofs**](https://arxiv.org/abs/2311.09802) <br> | Arxiv | 2024 |Reasoning| [Github](https://github.com/DAMO-NLP-SG/CaRing) |
 |[**SymBa: Symbolic Backward Chaining for Structured Natural Language Reasoning**](https://arxiv.org/pdf/2402.12806) <br> | Arxiv | 2025 |Reasoning|[Github](https://github.com/lbox-kr/symba)|
 |[**Frugal LMs Trained to Invoke Symbolic Solvers Achieve Parameter-Efficient Arithmetic Reasoning**](https://arxiv.org/abs/2312.05571) <br> | AAAI | 2024 |Math Reasoning|-|
+|[**ChatLogic: Integrating Logic Programming with Large Language Models for Multi-Step Reasoning**](https://arxiv.org/abs/2407.10162) <br> | IJCNN | 2024 |Reasoning|[Github](https://github.com/Strong-AI-Lab/ChatLogic)|
 |[**Lemur: Integrating Large Language Models in Automated Program Verification**](https://arxiv.org/abs/2310.04870) <br> | ICLR | 2024 |Code Generation|-|
 |[**Symbol-LLM: Leverage Language Models for Symbolic System in Visual Human Activity Reasoning**](https://proceedings.neurips.cc/paper_files/paper/2023/hash/5edb57c05c81d04beb716ef1d542fe9e-Abstract-Conference.html) <br> | NeurIPS | 2023 |Robotics|[Github](https://mvig-rhos.com/symbol_llm)|
 |[**Parsel: Algorithmic Reasoning with Language Models by Composing Decompositions**](https://arxiv.org/abs/2212.10561)<br> | NeurIPS | 2023 |Robotics| [Github](https://github.com/ezelikman/parsel) |
@@ -339,6 +343,11 @@
 |[**Adaptable Logical Control for Large Language Models**](https://arxiv.org/abs/2406.13892) <br> | NeurIPS | 2024 | - |
 |[**Rule Extrapolation in Language Models: A Study of Compositional Generalization on OOD Prompts**](https://arxiv.org/abs/2409.13728) <br> | NeurIPS | 2024 | - |
 |[**Unlocking the Capabilities of Thought: A Reasoning Boundary Framework to Quantify and Optimize Chain-of-Thought**](https://arxiv.org/pdf/2410.05695) <br> | NeurIPS | 2024 | [Github](https://github.com/LightChen233/reasoning-boundary)|
+|[**Large language models are not strong abstract reasoners**](https://arxiv.org/abs/2305.19555) <br> | IJCAI | 2024 |[Github](https://github.com/Strong-AI-Lab/Logical-and-abstract-reasoning)|
+|[**Multi-Step Deductive Reasoning Over Natural Language: An Empirical Study on Out-of-Distribution Generalisation**](https://arxiv.org/abs/2207.14000) <br> | IJCLR | 2022 |[Github](https://github.com/Strong-AI-Lab/Multi-Step-Deductive-Reasoning-Over-Natural-Language)|
+|[**Assessing and Enhancing the Robustness of Large Language Models with Task Structure Variations for Logical Reasoning**](https://arxiv.org/abs/2310.09430) <br> | ICONIP | 2024 |[Github](https://github.com/Strong-AI-Lab/Logical-and-abstract-reasoning)|
+|[**Conflict-Aware Fusion: Mitigating Logic Inertia in Large Language Models via Structured Cognitive Priors**](https://arxiv.org/abs/2512.06393) <br> | Arxiv | 2025 |-|
+|[**RLearner-LLM: Balancing Logical Grounding and Fluency in Large Language Models via Hybrid Direct Preference Optimization**](https://arxiv.org/abs/2605.04539) <br> | Arxiv | 2026 |-|
 
 
 
