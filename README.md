@@ -260,6 +260,7 @@
 |[**Enhancing Reasoning through Process Supervision with Monte Carlo Tree Search**](https://arxiv.org/pdf/2501.01478)|  NeurMAD Workshop @ AAAI| 2025 |Math Reasoning|-|
 |[**STP: Self-play LLM Theorem Provers with Iterative Conjecturing and Proving**](https://arxiv.org/pdf/2502.00212)|Arxiv| 2025 |Theorem Proving|[Github](https://github.com/kfdong/STP)|
 |[**SRA-MCTS: Self-driven Reasoning Augmentation with Monte Carlo Tree Search for Code Generation**](https://arxiv.org/pdf/2411.11053)|Arxiv| 2024 |Reasoning|[Github](https://github.com/DIRECT-BIT/SRA-MCTS)|
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - | - | - |
 
 ## 📖 LLM plus Symbolic
 ### Symbolic Formatted Reasoning
